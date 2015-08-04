@@ -1,0 +1,1 @@
+sudo sshfs root@10.100.0.16:/var/www/ /mnt -o uid=1000 -o gid=1000 -o allow_other 
