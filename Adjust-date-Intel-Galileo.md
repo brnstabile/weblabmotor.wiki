@@ -1,0 +1,1 @@
+ date mmddHHMMYYYY | hwclock -w 
