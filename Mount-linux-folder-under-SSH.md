@@ -1,1 +1,1 @@
-sudo sshfs root@192.168.1.16:/opt/weblabmotor/web /media/rpi -o uid=1000 -o gid=1000 -o allow_other 
+sudo sshfs root@192.168.0.100:/opt/weblabmotor/web /media/rpi -o uid=1000 -o gid=1000 -o allow_other 
