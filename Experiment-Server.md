@@ -21,7 +21,7 @@ A extensão .sh representa um arquivo shell script.
 Neste arquivo devemos colocar o conteudo referente a execução do servidor .jar e ainda os parâmetros necessários para o sistema reconhecer este script na inicilização do sistema. Apresentamos o conteúdo abaixo como uma exemplo:
 
 
-`    ### BEGIN INIT INFO`
+    `### BEGIN INIT INFO`
     `# Provides: JavaXmlRpcServer`
     `# Required-Start: $all`
     `# Required-Stop:`
