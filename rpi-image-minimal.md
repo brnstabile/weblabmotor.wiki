@@ -27,3 +27,4 @@ And the localization:
 
     dpkg-reconfigure locales
 
+https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CB0QFjAAahUKEwjW-b7p85fIAhVEDpAKHYJKANw&url=http%3A%2F%2Fwww.linuxsystems.it%2Fraspbian-wheezy-armhf-raspberry-pi-minimal-image%2F&usg=AFQjCNFxomFtgSIcOO9xZRaEeNRpxR3-6Q
