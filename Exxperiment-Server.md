@@ -20,7 +20,7 @@ A extensão .sh representa um arquivo shell script.
 
 Neste arquivo devemos colocar o conteudo referente a execução do servidor .jar e ainda os parâmetros necessários para o sistema reconhecer este script na inicilização do sistema. Apresentamos o conteúdo abaixo como uma exemplo:
 
-'
+`
 ### BEGIN INIT INFO
 # Provides: JavaXmlRpcServer
 # Required-Start: $all
@@ -37,7 +37,7 @@ nohup java -jar /home/pi/JavaXmlRpcServer.jar &
 
 
 exit 0
-'
+`
 
 Para introduzir este conteúdo através do vim pressione a tecla Insert e cole o conteúdo com as teclas Ctrl+Shift+V. A tecla Shift é neceessária para copiar e colar itens no bash. Certifique-se para que o arquivo .jar esteja no diretório correto, assim como suas informações.
 
